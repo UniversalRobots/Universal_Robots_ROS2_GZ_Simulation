@@ -8,7 +8,6 @@ upstream changes some pipelines might turn red temporarily which can be expected
     <th></th>
     <th>Humble</th>
     <th>Jazzy</th>
-    <th>Kilted</th>
     <th>Lyrical</th>
     <th>Rolling</th>
   </tr>
@@ -101,9 +100,6 @@ upstream changes some pipelines might turn red temporarily which can be expected
     </td>
     <td>
       <a href='https://build.ros2.org/job/Jbin_uN64__ur_simulation_gz__ubuntu_noble_amd64__binary/'><img src='https://build.ros2.org/job/Jbin_uN64__ur_simulation_gz__ubuntu_noble_amd64__binary/badge/icon?subject=uN64_ur_simulation_gz'></a>
-    </td>
-    <td>
-      <a href='https://build.ros2.org/job/Kbin_uN64__ur_simulation_gz__ubuntu_noble_amd64__binary/'><img src='https://build.ros2.org/job/Kbin_uN64__ur_simulation_gz__ubuntu_noble_amd64__binary/badge/icon?subject=uN64_ur_simulation_gz'></a>
     </td>
     <td>
       <a href='https://build.ros2.org/job/Lbin_uR64__ur_simulation_gz__ubuntu_resolute_amd64__binary/'><img src='https://build.ros2.org/job/Lbin_uR64__ur_simulation_gz__ubuntu_resolute_amd64__binary/badge/icon?subject=uR64_ur_simulation_gz'></a>
