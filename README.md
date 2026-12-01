@@ -9,14 +9,12 @@ Example files and configurations for Gazebo simulation of Universal Robots' mani
     <th></th>
     <th>Humble</th>
     <th>Jazzy</th>
-    <th>Kilted</th>
     <th>Lyrical</th>
     <th>Rolling</th>
   </tr>
   <tr>
     <th>Branch</th>
     <td><a href="https://github.com/UniversalRobots/Universal_Robots_ROS2_GZ_Simulation/tree/humble">humble</a></td>
-    <td><a href="https://github.com/UniversalRobots/Universal_Robots_ROS2_GZ_Simulation/tree/jazzy">jazzy</a></td>
     <td><a href="https://github.com/UniversalRobots/Universal_Robots_ROS2_GZ_Simulation/tree/jazzy">jazzy</a></td>
     <td><a href="https://github.com/UniversalRobots/Universal_Robots_ROS2_GZ_Simulation/tree/ros2">ros2</a></td>
     <td><a href="https://github.com/UniversalRobots/Universal_Robots_ROS2_GZ_Simulation/tree/ros2">ros2</a></td>
@@ -33,12 +31,6 @@ Example files and configurations for Gazebo simulation of Universal Robots' mani
       <a href="https://github.com/UniversalRobots/Universal_Robots_ROS2_GZ_Simulation/actions/workflows/jazzy-binary-main.yml?query=event%3Aschedule++">
          <img src="https://github.com/UniversalRobots/Universal_Robots_ROS2_GZ_Simulation/actions/workflows/jazzy-binary-main.yml/badge.svg?event=schedule"
               alt="Jazzy Binary Main"/>
-      </a> <br />
-    </td>
-    <td> <!-- Kilted -->
-      <a href="https://github.com/UniversalRobots/Universal_Robots_ROS2_GZ_Simulation/actions/workflows/kilted-binary-main.yml?query=event%3Aschedule++">
-         <img src="https://github.com/UniversalRobots/Universal_Robots_ROS2_GZ_Simulation/actions/workflows/kilted-binary-main.yml/badge.svg?event=schedule"
-              alt="Kilted Binary Main"/>
       </a> <br />
     </td>
     <td> <!-- Lyrical -->
@@ -61,9 +53,6 @@ Example files and configurations for Gazebo simulation of Universal Robots' mani
     </td>
     <td>
       <a href='https://build.ros2.org/job/Jbin_uN64__ur_simulation_gz__ubuntu_noble_amd64__binary/'><img src='https://build.ros2.org/job/Jbin_uN64__ur_simulation_gz__ubuntu_noble_amd64__binary/badge/icon?subject=uN64_ur_simulation_gz'></a>
-    </td>
-    <td>
-      <a href='https://build.ros2.org/job/Kbin_uN64__ur_simulation_gz__ubuntu_noble_amd64__binary/'><img src='https://build.ros2.org/job/Kbin_uN64__ur_simulation_gz__ubuntu_noble_amd64__binary/badge/icon?subject=uN64_ur_simulation_gz'></a>
     </td>
     <td>
       <a href='https://build.ros2.org/job/Lbin_uR64__ur_simulation_gz__ubuntu_resolute_amd64__binary/'><img src='https://build.ros2.org/job/Lbin_uR64__ur_simulation_gz__ubuntu_resolute_amd64__binary/badge/icon?subject=uR64_ur_simulation_gz'></a>
